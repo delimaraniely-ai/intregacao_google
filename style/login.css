@@ -1,0 +1,13 @@
+.btn-login {
+    background-color: lightcoral;
+    color: azure;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 24px;
+    cursor: pointer;
+    /* espacamentos */
+    margin: 500px;
+    margin-top: 500px;
+    margin-bottom: 500px;
+}
